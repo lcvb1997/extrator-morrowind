@@ -14,6 +14,13 @@ Os scripts abrem o arquivo `Morrowind.esm` da versão original do jogo e extraem
 - `openpyxl`, somente para gerar a planilha de codificação: `pip install -r requirements.txt`
 - Uma cópia do `Morrowind.esm` (Steam, GOG ou disco original). O programa procura nos caminhos mais comuns em que o jogo é instalado.
 
+## Como baixar os scripts
+
+1. Na página do repositório no GitHub, clique no botão verde **Code**.
+2. Clique em **Download ZIP**.
+3. Extraia o arquivo `.zip` em uma pasta de sua escolha.
+4. Abra um terminal nessa pasta e siga as instruções de uso abaixo.
+
 ## Como usar a ferramenta
 
 **Interface gráfica** (a forma mais simples)
