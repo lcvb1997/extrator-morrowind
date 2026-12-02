@@ -1,0 +1,7 @@
+# resultados da extração (contêm texto do jogo)
+saida/
+*.esm
+*.esp
+*.bsa
+__pycache__/
+*.pyc
